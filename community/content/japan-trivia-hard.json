@@ -230,16 +230,16 @@
     "Takayama"
   ],
   "correctIndex": 0
-},
+  },
   {
-    "question": "Which Japanese island chain is known for tropical beaches and coral reefs? (Community variation 27)",
+    "question": "What is the Japanese name for the autumn moon-viewing festival?",
     "difficulty": "hard",
     "answers": [
-      "Okinawa",
-      "Sado",
-      "Awaji",
-      "Oki"
+      "Tanabata",
+      "Tsukimi",
+      "Shogatsu",
+      "Hina Matsuri"
     ],
-    "correctIndex": 0
+    "correctAnswer": 1
   }
 ]
